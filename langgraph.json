@@ -1,0 +1,8 @@
+{
+    "graphs": {
+        "deep_research": "./src/deep_research/graph.py:deep_research"
+    },
+    "python_version": "3.11",
+    "env": "./.env",
+    "dependencies": ["."]
+}
